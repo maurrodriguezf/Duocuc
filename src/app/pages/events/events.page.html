@@ -1,0 +1,13 @@
+<ion-header translucent>
+  <ion-toolbar>
+    <ion-title>Eventos</ion-title>
+    <ion-buttons slot="end">
+      <ion-button routerLink="/dashboard">Inicio</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-searchbar [(ngModel)]="query" placeholder="Buscar actividad"></ion-searchbar>
+  <app-item-list [items]="events"></app-item-list>
+</ion-content>

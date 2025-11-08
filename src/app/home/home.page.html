@@ -1,0 +1,35 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Blank
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Blank</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div id="container">
+    <strong>Mi UI con Ionic</strong>
+    <p>Ejemplo de componentes, formularios y animaciones.</p>
+
+    <section>
+      <h3>Agregar tarea</h3>
+      <app-task-form (created)="onCreated($event)"></app-task-form>
+    </section>
+
+    <section>
+      <h3>Lista de tareas</h3>
+      <app-item-list [items]="tasks"></app-item-list>
+    </section>
+
+    <section>
+      <h3>Galería de tarjetas</h3>
+      <app-card-gallery></app-card-gallery>
+    </section>
+  </div>
+</ion-content>
